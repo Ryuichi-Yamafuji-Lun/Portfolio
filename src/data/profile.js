@@ -14,7 +14,7 @@ export const profile = {
   pitch: "I build AI agent systems and the backend infrastructure that keeps them fast and reliable.",
   facts: [
     { label: "Open to connect", available: true },
-    { label: "Graduating Dec 2026" },
+    { label: "M.S. CS, USC · Dec 2026" },
     { label: "U.S. Permanent Resident" },
   ],
   footer: "Ryuichi (Ryu) Lun · São Paulo → Honolulu → Tokyo → Los Angeles",

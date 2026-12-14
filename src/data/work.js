@@ -11,7 +11,7 @@ export const projects = [
     span: 7,
     image: mirrorImg,
     alt: "MIRROR diagram: a sender agent sends one message over three routes, an intermediary rewrites one copy, and the receiver delivers the version that two of three routes agree on",
-    badge: "FLMSec Workshop @ NeurIPS 2026 · Poster, Paris Dec 13",
+    badge: "FLMSec Workshop @ NeurIPS 2026 · Poster presented in Paris",
     title: "MIRROR: Multipath Quorum Integrity for LLM Multi-Agent Communication",
     sub: "First author, led a 4-person team",
     lead: "Protects messages between LLM agents from an intermediary that can read and rewrite them.",
