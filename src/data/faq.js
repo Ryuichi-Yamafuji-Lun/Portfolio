@@ -62,7 +62,7 @@ export const faq = [
     a: "At USC his graduate coursework includes Adversarial & Trustworthy Foundation Models, Deep Learning, Machine Learning, Applied NLP, Artificial Intelligence, and Analysis of Algorithms. Outside class he completed Imperial College's Mathematics for Machine Learning and earned AWS Certified Cloud Practitioner.",
     tiles: ["education"] },
   { q: ["awards", "honors", "scholarship", "certifications", "aws certified"],
-    a: "Keio's Outstanding Graduation Project Award (2024, one of 12 recipients) the 1999 Mita-kai Scholarship, and Keio's GIC and GIGA program certificates. Certifications: AWS Certified Cloud Practitioner and Imperial College's Mathematics for Machine Learning." },
+    a: "Keio's Outstanding Graduation Project Award (2024, one of 12 recipients), the 1999 Mita-kai Scholarship, and Keio's GIC and GIGA program certificates. Certifications: AWS Certified Cloud Practitioner and Imperial College's Mathematics for Machine Learning." },
   { q: ["volunteering", "volunteer work", "community service", "honolulu marathon"],
     a: "He volunteered with the Honolulu Marathon Association, doing first aid and triage for injured runners and translating between Japanese-speaking patients and doctors." },
   { q: ["high school", "punahou", "where did he go to high school"],
